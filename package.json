@@ -1,0 +1,15 @@
+{
+  "name": "licscan-cli",
+  "version": "0.1.0",
+  "description": "Scan package manifests for license fields and flag copyleft entries.",
+  "type": "module",
+  "bin": {
+    "licscan": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  },
+  "author": "Mei Watanabe",
+  "license": "MIT"
+}
